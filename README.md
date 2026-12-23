@@ -150,7 +150,6 @@ On `pages/auth/login.html`, click any of the **Quick Autofill** buttons or use:
 - **Department Officer:** `officer.dormitory@dbu.edu.et` / `Officer@2026`
 - **Administrator:** `admin@dbu.edu.et` / `Admin@2026`
 
-> Note: Frontend demonstration data is stored locally in `localStorage` (`dbu_clear_demo_db_v2`) via `DemoStore` in `js/api.js`. There is no fake backend server; clearing browser storage resets the sample dataset.
 
 ---
 
